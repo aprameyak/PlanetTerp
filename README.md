@@ -12,7 +12,7 @@ All contributions are welcome, whether that be opening an issue with a bug or fe
 
 ### Setup
 
-PlanetTerp is developed against python 3.9. It's likely that 3.7+ will work as well, but we only officially support 3.9+.
+Use Python 3.12 for local development. Django 5.2 requires Python 3.10 or newer.
 
 You'll also need to set up [MySQL](https://www.mysql.com/) if you haven't already. PlanetTerp is developed against MySQL 8.0, but any reasonably recent version should work.
 
